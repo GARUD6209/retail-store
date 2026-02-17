@@ -1,1 +1,71 @@
+# Build directories
 /build/
+/target/
+
+# Maven
+*.jar
+*.war
+*.ear
+*.zip
+
+# Compiled Java files
+*.class
+*.o
+*.so
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+.pydevproject
+.metadata
+bin/
+.factorypath
+
+# IDE - VS Code
+.vscode/
+*.code-workspace
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# IDE - NetBeans
+nbproject/
+.nb-gradle/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Database
+*.sql
+*.db
+*.sqlite
+*.mdb
+
+# Environment and configuration
+.env
+.env.local
+*.properties.local
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# Generated files
+/cargo.log
+java_files.txt
+build.log
+build-result.log
+tomcat.log
